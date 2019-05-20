@@ -1,3 +1,12 @@
+## Summary
+
+* [Dependencies](#dependencies)
+* [Cron Job Format](#cron-job-format)
+* [How to setup](#how-to-setup)
+  * [Server side](#server-side)
+  * [Client side](#client-side)
+* [Error Handling](#error-handling)
+
 ## Dependencies
 
 Sidekiq uses `redis` as its persistence layer. In your development environment add it to `docker-compose.yml`:
